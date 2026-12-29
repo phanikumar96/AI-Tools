@@ -17,6 +17,7 @@ This is a curated list of AI tools and resources, organized by category, to enha
 *   [Microsoft Designer](https://designer.microsoft.com/) - *AI-driven graphic design tool.*
 *   [Krea.ai](https://www.krea.ai/) - *Platform for AI-powered visual content creation and editing.*
 *   [Kling AI](https://klingai.com/) - *AI platform for video editing and creation.*
+*   [LobbyClip](https://www.lobbyclip.com/) - *Two-photo duo clips for friends, couples or pets; paid video generation with separate free photo-layout PNG downloads.*
 *   **Face Swap:**
     *   [AI FaceSwap](https://aifaceswap.io/) - *AI tool for swapping faces in photos and videos.*
     *   [Vidnoz](https://www.vidnoz.com/) - *Video platform with face-swapping and editing functionalities.*
